@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== FIXED NAVIGATION ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-bracket">[</span>NEXUS<span class="logo-bracket">]</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-item active" data-label="Home">Home</a></li>
+        <li><a href="#about" class="nav-item" data-label="About">About</a></li>
+        <li><a href="#work" class="nav-item" data-label="Work">Work</a></li>
+        <li><a href="#services" class="nav-item" data-label="Services">Services</a></li>
+        <li><a href="#contact" class="nav-item" data-label="Contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-cta" id="navCta">Launch →</button>
+
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Scroll progress line -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag">// TASK 01 — RESPONSIVE LANDING PAGE</p>
+      <h1 class="hero-title">
+        <span class="line">WE BUILD</span>
+        <span class="line accent">THINGS THAT</span>
+        <span class="line">MATTER.</span>
+      </h1>
+      <p class="hero-sub">Interactive interfaces with purpose and precision.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-primary">Explore Work</a>
+        <a href="#about" class="btn-ghost">Learn More ↓</a>
+      </div>
+    </div>
+    <div class="hero-counter">
+      <div class="counter-item"><span class="count">200+</span><span class="count-label">Projects</span></div>
+      <div class="counter-item"><span class="count">98%</span><span class="count-label">Satisfaction</span></div>
+      <div class="counter-item"><span class="count">12yr</span><span class="count-label">Experience</span></div>
+    </div>
+    <div class="scroll-hint">SCROLL ↓</div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section">
+    <div class="section-inner">
+      <div class="section-tag"style="font-size:25px">01 / ABOUT</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Crafting<br /><em>digital</em><br />experiences.</h2>
+        </div>
+        <div class="about-right">
+          <p class="about-text">We are a small, opinionated studio obsessed with craft. Every pixel is deliberate. Every interaction considered. We don't do generic — we do memorable.</p>
+          <p class="about-text">Our process is rooted in research, refined through iteration, and delivered with precision. From concept to launch, we're relentless about quality.</p>
+          <div class="about-tags">
+            <span class="tag">Strategy</span>
+            <span class="tag">Design</span>
+            <span class="tag">Engineering</span>
+            <span class="tag">Motion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK SECTION ===== -->
+  <section id="work" class="section work-section">
+    <div class="section-inner">
+      <div class="section-tag" style="font-size:25px">02 / WORK</div>
+      <h2 class="section-title center">Selected<br /><em>Projects</em></h2>
+      <div class="projects-grid">
+        <div class="project-card" data-index="01">
+          <div class="project-img" style="background: linear-gradient(135deg, #ff3c3c22, #ff3c3c55);"></div>
+          <div class="project-info">
+            <span class="project-num">01</span>
+            <h3 class="project-name">Orbit Dashboard</h3>
+            <p class="project-type">SaaS / UI Design</p>
+          </div>
+          <div class="project-hover">View →</div>
+        </div>
+        <div class="project-card" data-index="02">
+          <div class="project-img" style="background: linear-gradient(135deg, #3c8fff22, #3c8fff55);"></div>
+          <div class="project-info">
+            <span class="project-num">02</span>
+            <h3 class="project-name">Nova Commerce</h3>
+            <p class="project-type">E-Commerce / Branding</p>
+          </div>
+          <div class="project-hover">View →</div>
+        </div>
+        <div class="project-card" data-index="03">
+          <div class="project-img" style="background: linear-gradient(135deg, #3cffa522, #3cffa555);"></div>
+          <div class="project-info">
+            <span class="project-num">03</span>
+            <h3 class="project-name">Pulse Analytics</h3>
+            <p class="project-type">Data / Motion</p>
+          </div>
+          <div class="project-hover">View →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section services-section">
+    <div class="section-inner">
+      <div class="section-tag"style="font-size:25px">03 / SERVICES</div>
+      <h2 class="section-title">What We<br /><em>Offer</em></h2>
+      <div class="services-list">
+        <div class="service-row">
+          <span class="service-num">01</span>
+          <h3 class="service-name">UI / UX Design</h3>
+          <p class="service-desc">Research-driven interfaces that convert and delight.</p>
+          <span class="service-arrow">↗</span>
+        </div>
+        <div class="service-row">
+          <span class="service-num">02</span>
+          <h3 class="service-name">Frontend Development</h3>
+          <p class="service-desc">Pixel-perfect builds with performance as a core value.</p>
+          <span class="service-arrow">↗</span>
+        </div>
+        <div class="service-row">
+          <span class="service-num">03</span>
+          <h3 class="service-name">Motion & Interaction</h3>
+          <p class="service-desc">Animation that communicates, not decorates.</p>
+          <span class="service-arrow">↗</span>
+        </div>
+        <div class="service-row">
+          <span class="service-num">04</span>
+          <h3 class="service-name">Brand Identity</h3>
+          <p class="service-desc">Visual systems built to last across every touchpoint.</p>
+          <span class="service-arrow">↗</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="section-inner">
+      <div class="section-tag"style="font-size:25px">04 / CONTACT</div>
+      <h2 class="section-title giant">LET'S<br />TALK.</h2>
+      <a href="mailto:hello@nexus.studio" class="contact-email">hello@nexus.studio →</a>
+    </div>
+    <div class="contact-footer">
+      <span>© 2026 NEXUS STUDIO</span>
+      <span>ALL RIGHTS RESERVED</span>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
